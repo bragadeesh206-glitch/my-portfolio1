@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bragadeeshwaran N — Full-Stack &amp; Data Analytics Portfolio</title>
+  <meta name="description" content="Portfolio of Bragadeeshwaran N, B.Tech CSE (IoT) student at B.S. Abdur Rahman Crescent Institute of Science and Technology. Full-stack web development, OpenAI API integration, and Data Science / Power BI analytics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Bragadeeshwaran N home">
+        <span class="brand-mark" aria-hidden="true">BN</span>
+        <span>Bragadeeshwaran N</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="7" y2="7"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="17" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to Software Engineering &amp; Data Analytics Internships
+        </div>
+
+        <h1>Bragadeeshwaran N</h1>
+        <p class="hero-subtitle">B.Tech CSE (IoT) &middot; Full-Stack Developer &amp; Data Analytics</p>
+        <p class="hero-bio">
+          5th-semester Computer Science and Engineering (Internet of Things) undergraduate at
+          B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai (Class of 2028).
+          I build full-stack web applications with Node.js, Express.js, and MySQL, integrate AI APIs,
+          and transform large datasets into interactive Power BI dashboards.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="assets/Bragadeeshwaran_N_Resume.pdf" download="Bragadeeshwaran_N_Resume.pdf">Download Resume (PDF)</a>
+          <a class="btn btn-secondary" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="hero-links">
+          <a href="mailto:bragadeesh206@gmail.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            bragadeesh206@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/bragadeeshwaran-n-595089320" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/bragadeesh206-glitch" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            github.com/bragadeesh206-glitch
+          </a>
+          <span>Chennai, Tamil Nadu, India</span>
+        </div>
+
+        <div class="stats-strip reveal">
+          <div class="stat-card">
+            <div class="stat-value">6.5 / 10</div>
+            <div class="stat-label">CGPA &middot; 0 Active Backlogs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">51,290</div>
+            <div class="stat-label">Retail Records Analyzed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">30+</div>
+            <div class="stat-label">Production DAX Measures</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">7 Verified</div>
+            <div class="stat-label">Certificates (IIT-B, IBM, BITS)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 &middot; Profile</div>
+            <h2 class="section-title">About Me</h2>
+          </div>
+        </div>
+
+        <p class="about-text reveal">
+          I am currently pursuing a B.Tech in Computer Science and Engineering (Internet of Things) at
+          B.S. Abdur Rahman Crescent Institute of Science and Technology (graduating 2028, Semester 5).
+          Across coursework, a Data Science internship at Top Tech Developers, and independent projects,
+          I focus on building reliable backend-connected web applications, designing clean relational and
+          dimensional schemas, and turning raw transactional data into clear visual insights.
+        </p>
+
+        <div class="about-grid">
+          <div class="card reveal">
+            <h3 class="pillar-title">Full-Stack Web Engineering</h3>
+            <p class="pillar-text">
+              RESTful API design with Node.js and Express.js, relational MySQL modeling, session and JWT
+              authentication, bcrypt hashing, file uploads via Multer, and modular HTML/CSS/JavaScript UIs.
+            </p>
+          </div>
+          <div class="card reveal">
+            <h3 class="pillar-title">Data Science &amp; Business Intelligence</h3>
+            <p class="pillar-text">
+              Data profiling and cleansing, Power Query (M) ETL automation, Kimball Star Schema modeling,
+              DAX time intelligence, RFM customer segmentation, and interactive Power BI Desktop dashboards.
+            </p>
+          </div>
+          <div class="card reveal">
+            <h3 class="pillar-title">AI APIs &amp; Applied Prototyping</h3>
+            <p class="pillar-text">
+              Integrating speech-to-text transcription via OpenAI API (gpt-transcribe) with browser-native
+              MediaRecorder capture, alongside structured electromechanical prototyping and test planning.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 &middot; Capabilities</div>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-desc">Filter by domain to view languages, frameworks, data tools, and core foundations.</p>
+          </div>
+
+          <div class="filter-bar" id="skillsFilter" role="tablist" aria-label="Filter technical skills">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="languages">Languages</button>
+            <button class="filter-btn" type="button" data-filter="web">Web &amp; Backend</button>
+            <button class="filter-btn" type="button" data-filter="data">Databases &amp; BI</button>
+            <button class="filter-btn" type="button" data-filter="tools">Tools &amp; Hardware</button>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-group reveal" data-category="languages">
+            <h3 class="skill-group-title">Programming Languages</h3>
+            <div class="chip-list">
+              <span class="chip">Python</span>
+              <span class="chip">C++</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal" data-category="web">
+            <h3 class="skill-group-title">Frontend &amp; Web Technologies</h3>
+            <div class="chip-list">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">React</span>
+              <span class="chip">MediaRecorder API</span>
+              <span class="chip">Fetch API</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal" data-category="web">
+            <h3 class="skill-group-title">Backend, Auth &amp; APIs</h3>
+            <div class="chip-list">
+              <span class="chip">Node.js</span>
+              <span class="chip">Express.js</span>
+              <span class="chip">Django</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">JWT</span>
+              <span class="chip">bcrypt / bcryptjs</span>
+              <span class="chip">express-session</span>
+              <span class="chip">Multer</span>
+              <span class="chip">OpenAI API (gpt-transcribe)</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal" data-category="data">
+            <h3 class="skill-group-title">Databases &amp; Data Engineering</h3>
+            <div class="chip-list">
+              <span class="chip">MySQL</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">RDBMS</span>
+              <span class="chip">Dimensional Modeling</span>
+              <span class="chip">Kimball Star Schema</span>
+              <span class="chip">ETL Pipelines</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal" data-category="data">
+            <h3 class="skill-group-title">Data Science &amp; Business Intelligence</h3>
+            <div class="chip-list">
+              <span class="chip">Power BI Desktop</span>
+              <span class="chip">Power Query (M)</span>
+              <span class="chip">DAX</span>
+              <span class="chip">Data Profiling &amp; Cleansing</span>
+              <span class="chip">Exploratory Data Analysis (EDA)</span>
+              <span class="chip">RFM Analysis</span>
+              <span class="chip">Machine Learning (Python)</span>
+              <span class="chip">Microsoft Excel</span>
+              <span class="chip">VertiPaq</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal" data-category="tools">
+            <h3 class="skill-group-title">Developer Tools &amp; Foundations</h3>
+            <div class="chip-list">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Visual Studio Code</span>
+              <span class="chip">MySQL Workbench</span>
+              <span class="chip">npm</span>
+              <span class="chip">CORS</span>
+              <span class="chip">dotenv</span>
+              <span class="chip">Agile Sprints</span>
+              <span class="chip">Electromechanical Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 &middot; Internship</div>
+            <h2 class="section-title">Experience</h2>
+          </div>
+        </div>
+
+        <article class="card exp-card reveal">
+          <div class="exp-top">
+            <div>
+              <h3 class="exp-role">Data Science Intern</h3>
+              <p class="exp-company">Top Tech Developers (ISO 9001:2015 Certified) &middot; K.K. Nagar West, Chennai</p>
+            </div>
+            <div class="exp-meta">
+              <span>01 Jul 2026 &ndash; 15 Jul 2026</span>
+              <span>Cert No: TTDIN/2796</span>
+            </div>
+          </div>
+
+          <p class="exp-project">Project: Global Retail Enterprise Analytics &amp; Strategic Business Intelligence Dashboard</p>
+
+          <ul class="bullet-list">
+            <li>
+              Profiled and audited the <strong>51,290-record</strong> Kaggle Global Superstore dataset across
+              <strong>147 countries</strong>, 4 fiscal years, 3 segments, and 17 sub-categories, surfacing type
+              anomalies, outliers, and discount tiers (0.00&ndash;0.85).
+            </li>
+            <li>
+              Engineered an automated <strong>Power Query (M) ETL pipeline</strong> to standardize strings,
+              enforce explicit data types, impute <strong>80.5% null postal codes</strong> (&ldquo;Not Recorded&rdquo;),
+              drop non-analytical Row ID, and derive <code>Shipping_Duration</code> and SLA <code>Delivery_Status</code> flags.
+            </li>
+            <li>
+              Designed a <strong>Kimball Star Schema</strong> decomposing flat CSV data into <code>Fact_Orders</code>
+              and 4 dimension tables (<code>Dim_Customer</code>, <code>Dim_Product</code>, <code>Dim_Geography</code>
+              with surrogate <code>Geo_ID</code>, <code>Dim_Date</code>) using 1-to-many single-direction relationships
+              to optimize VertiPaq compression.
+            </li>
+            <li>
+              Authored <strong>30+ production DAX measures</strong> spanning core KPIs, Time Intelligence (YoY, YTD,
+              3-month rolling average), RFM customer segmentation, discount-induced profit loss (&gt;20% tier),
+              On-Time Delivery Rate %, and Pareto top 20% customer sales share.
+            </li>
+            <li>
+              Delivered an interactive <strong>Microsoft Power BI Desktop</strong> dashboard with cross-filtering slicers
+              for monthly trends, regional sales, and profit analysis via Agile sprints with daily standups and a measure dictionary.
+            </li>
+          </ul>
+
+          <div class="exp-tags">
+            <span class="chip chip-subtle">Power BI</span>
+            <span class="chip chip-subtle">Power Query (M)</span>
+            <span class="chip chip-subtle">DAX</span>
+            <span class="chip chip-subtle">Kimball Star Schema</span>
+            <span class="chip chip-subtle">ETL</span>
+            <span class="chip chip-subtle">RFM Segmentation</span>
+            <span class="chip chip-subtle">Agile</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 &middot; Selected Work</div>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-desc">Click any project for detailed architecture, database design, and verified implementation notes.</p>
+          </div>
+
+          <div class="filter-bar" id="projectsFilter" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-btn" type="button" data-filter="ai">AI / API</button>
+            <button class="filter-btn" type="button" data-filter="data">Data &amp; BI</button>
+            <button class="filter-btn" type="button" data-filter="hardware">Hardware / IoT</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- AltoVibe -->
+          <article class="card project-card reveal" data-category="fullstack">
+            <div class="project-head">
+              <span class="project-cat">Full-Stack</span>
+              <span class="project-date">Web Application</span>
+            </div>
+            <h3 class="project-title">AltoVibe &ndash; Car Pooling Management System</h3>
+            <p class="project-summary">
+              Centralized ride-sharing web application connecting drivers and passengers with RESTful Express.js APIs,
+              normalized 3-table MySQL storage, and dynamic intermediate stopping-point validation.
+            </p>
+            <ul class="project-highlights">
+              <li>REST APIs + normalized MySQL schema (users, rides, bookings)</li>
+              <li>Ordered stopping-point &amp; ascending fare validation</li>
+              <li>bcrypt hashing, express-session auth &amp; My Bookings view</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip chip-subtle">HTML5</span>
+              <span class="chip chip-subtle">CSS3</span>
+              <span class="chip chip-subtle">JavaScript</span>
+              <span class="chip chip-subtle">Node.js</span>
+              <span class="chip chip-subtle">Express.js</span>
+              <span class="chip chip-subtle">MySQL</span>
+            </div>
+            <div class="project-footer">
+              <span class="honesty-note">Core CRUD &amp; auth implemented</span>
+              <button class="btn btn-secondary btn-sm" type="button" data-project-modal="altovibe">View Details</button>
+            </div>
+          </article>
+
+          <!-- PresentAI -->
+          <article class="card project-card reveal" data-category="fullstack ai">
+            <div class="project-head">
+              <span class="project-cat">Full-Stack &middot; AI</span>
+              <span class="project-date">Web Application</span>
+            </div>
+            <h3 class="project-title">AI Presentation Coach (PresentAI)</h3>
+            <p class="project-summary">
+              Student presentation practice platform featuring browser-native WebM microphone capture,
+              playback, Multer audio uploads (25 MB cap), and speech-to-text transcription via OpenAI&rsquo;s
+              <code>gpt-transcribe</code> API.
+            </p>
+            <ul class="project-highlights">
+              <li>MediaRecorder API capture, built-in playback &amp; downloads</li>
+              <li>OpenAI transcription persisted in MySQL</li>
+              <li>bcryptjs + JWT auth (1-day expiry) &amp; ON DELETE CASCADE schema</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip chip-subtle">Node.js</span>
+              <span class="chip chip-subtle">Express.js</span>
+              <span class="chip chip-subtle">MySQL</span>
+              <span class="chip chip-subtle">OpenAI API</span>
+              <span class="chip chip-subtle">Multer</span>
+              <span class="chip chip-subtle">JWT</span>
+            </div>
+            <div class="project-footer">
+              <span class="honesty-note">ML scoring noted as future scope</span>
+              <button class="btn btn-secondary btn-sm" type="button" data-project-modal="presentai">View Details</button>
+            </div>
+          </article>
+
+          <!-- Retail BI -->
+          <article class="card project-card reveal" data-category="data">
+            <div class="project-head">
+              <span class="project-cat">Data &amp; BI</span>
+              <span class="project-date">Jul 2026</span>
+            </div>
+            <h3 class="project-title">Global Retail Enterprise Analytics Dashboard</h3>
+            <p class="project-summary">
+              End-to-end BI analytics pipeline completed at Top Tech Developers across 51,290 Kaggle
+              Global Superstore records, 147 countries, and 4 fiscal years using Power Query (M),
+              Kimball Star Schema, and 30+ DAX measures.
+            </p>
+            <ul class="project-highlights">
+              <li>Automated M ETL + 80.5% null postal code imputation</li>
+              <li>Fact_Orders + 4 dimension Star Schema (VertiPaq optimized)</li>
+              <li>RFM segmentation, YoY/YTD &amp; Pareto top 20% measures</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip chip-subtle">Power BI</span>
+              <span class="chip chip-subtle">Power Query (M)</span>
+              <span class="chip chip-subtle">DAX</span>
+              <span class="chip chip-subtle">Star Schema</span>
+              <span class="chip chip-subtle">Excel</span>
+            </div>
+            <div class="project-footer">
+              <span class="honesty-note">Cert No: TTDIN/2796</span>
+              <button class="btn btn-secondary btn-sm" type="button" data-project-modal="retailbi">View Details</button>
+            </div>
+          </article>
+
+          <!-- Floor Cleaning Robot -->
+          <article class="card project-card reveal" data-category="hardware">
+            <div class="project-head">
+              <span class="project-cat">Hardware / IoT</span>
+              <span class="project-date">Dec 2026</span>
+            </div>
+            <h3 class="project-title">Floor Cleaning Robot (CSD 3141 Mini Project)</h3>
+            <p class="project-summary">
+              Low-cost, low-voltage 4-wheel DC gear motor demonstration prototype (~Rs. 1,075 estimated BOM)
+              combining water-pump drip dispensing and a rotating cotton mop under a single master slide switch.
+            </p>
+            <ul class="project-highlights">
+              <li>4-member team electromechanical build &amp; parallel wiring</li>
+              <li>Architecture diagrams, connection summary &amp; safety guide</li>
+              <li>Structured 11-case test plan for movement, flow &amp; leakage</li>
+            </ul>
+            <div class="chip-list">
+              <span class="chip chip-subtle">DC Gear Motors</span>
+              <span class="chip chip-subtle">Water Pump</span>
+              <span class="chip chip-subtle">Parallel Circuit</span>
+              <span class="chip chip-subtle">Test Planning</span>
+            </div>
+            <div class="project-footer">
+              <span class="honesty-note">ESP32/IoT link is future scope</span>
+              <button class="btn btn-secondary btn-sm" type="button" data-project-modal="robot">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 &middot; Credentials</div>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Python for Machine Learning Training</h3>
+              <span class="cert-score">98.00%</span>
+            </div>
+            <p class="cert-issuer">Spoken Tutorial, EduPyramids, SINE, IIT Bombay &middot; 2 Credits</p>
+            <div class="cert-meta">
+              <span>Nov 2026</span>
+              <span>ID: 42968920CW</span>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Programming with CSS, JavaScript and HTML</h3>
+            </div>
+            <p class="cert-issuer">Birla Institute of Technology &amp; Science (BITS), Pilani &middot; Coursera</p>
+            <div class="cert-meta">
+              <span>Oct 2026</span>
+              <a class="cert-link" href="https://coursera.org/verify/LRJA2WPBP7LA" target="_blank" rel="noopener noreferrer">Verify Credential &rarr;</a>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Data Analytics Foundations: Turn Data into Insights</h3>
+            </div>
+            <p class="cert-issuer">IBM &middot; Coursera</p>
+            <div class="cert-meta">
+              <span>Aug 2026</span>
+              <a class="cert-link" href="https://coursera.org/verify/D9M4287SJMSV" target="_blank" rel="noopener noreferrer">Verify Credential &rarr;</a>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Machine Learning with Python: Build Real-World ML Models</h3>
+            </div>
+            <p class="cert-issuer">IBM &middot; Coursera</p>
+            <div class="cert-meta">
+              <span>Aug 2026</span>
+              <a class="cert-link" href="https://coursera.org/verify/8KJFFHAGHBA2" target="_blank" rel="noopener noreferrer">Verify Credential &rarr;</a>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Data Science Internship Completion Certificate</h3>
+            </div>
+            <p class="cert-issuer">Top Tech Developers (ISO 9001:2015 Certified), Chennai</p>
+            <div class="cert-meta">
+              <span>Jul 2026</span>
+              <span>Cert No: TTDIN/2796</span>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">RDBMS PostgreSQL Training</h3>
+              <span class="cert-score">92.50%</span>
+            </div>
+            <p class="cert-issuer">Spoken Tutorial, EduPyramids, SINE, IIT Bombay &middot; 1 Credit</p>
+            <div class="cert-meta">
+              <span>Apr 2026</span>
+              <span>ID: 4296892DYC</span>
+            </div>
+          </div>
+
+          <div class="card cert-card reveal">
+            <div class="cert-top">
+              <h3 class="cert-title">Cpp Training (C++)</h3>
+              <span class="cert-score">87.50%</span>
+            </div>
+            <p class="cert-issuer">Spoken Tutorial, EduPyramids, SINE, IIT Bombay &middot; 2 Credits</p>
+            <div class="cert-meta">
+              <span>Nov 2025</span>
+              <span>ID: 4296892I4Q</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 &middot; Academics</div>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <div class="edu-list">
+          <div class="card edu-card reveal">
+            <div>
+              <h3 class="edu-degree">B.Tech in Computer Science and Engineering (Internet of Things)</h3>
+              <p class="edu-school">B.S. Abdur Rahman Crescent Institute of Science and Technology, Vandalur, Chennai</p>
+            </div>
+            <div class="edu-right">
+              <div>2024 &ndash; 2028 (Semester 5)</div>
+              <div class="edu-metric">CGPA: 6.5/10 &middot; Active Backlogs: 0</div>
+            </div>
+          </div>
+
+          <div class="card edu-card reveal">
+            <div>
+              <h3 class="edu-degree">Higher Secondary Certificate (Class XII, CBSE)</h3>
+              <p class="edu-school">Chellammal Vidyalaya, Thiruverumbur, Tiruchirappalli</p>
+            </div>
+            <div class="edu-right">
+              <div>2024</div>
+              <div class="edu-metric">66.40%</div>
+            </div>
+          </div>
+
+          <div class="card edu-card reveal">
+            <div>
+              <h3 class="edu-degree">Secondary School Certificate (Class X, CBSE)</h3>
+              <p class="edu-school">Thamarai International School, Kumbakonam</p>
+            </div>
+            <div class="edu-right">
+              <div>2022</div>
+              <div class="edu-metric">65.80%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">07 &middot; Get in Touch</div>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-desc">Reach out directly for internships, collaborations, or project discussions.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-items reveal">
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Email</div>
+                <a class="contact-val" href="mailto:bragadeesh206@gmail.com">bragadeesh206@gmail.com</a>
+              </div>
+              <button class="btn btn-secondary btn-sm" type="button" data-copy="bragadeesh206@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Phone</div>
+                <a class="contact-val" href="tel:+917558187478">+91 7558187478</a>
+              </div>
+              <button class="btn btn-secondary btn-sm" type="button" data-copy="+91 7558187478">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <a class="contact-val" href="https://www.linkedin.com/in/bragadeeshwaran-n-595089320" target="_blank" rel="noopener noreferrer">linkedin.com/in/bragadeeshwaran-n-595089320</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">GitHub</div>
+                <a class="contact-val" href="https://github.com/bragadeesh206-glitch" target="_blank" rel="noopener noreferrer">github.com/bragadeesh206-glitch</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Location</div>
+                <span class="contact-val">Chennai, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <div class="field">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" type="text" placeholder="e.g., Priya Sharma" required>
+            </div>
+            <div class="field">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" type="email" placeholder="you@company.com" required>
+            </div>
+            <div class="field">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" placeholder="Hi Bragadeeshwaran, we'd love to discuss an internship opportunity..." required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send via Email Client</button>
+            <p class="form-hint">Static portfolio: clicking send opens your default email app pre-filled to bragadeesh206@gmail.com.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Bragadeeshwaran N. Built with semantic HTML, CSS &amp; vanilla JavaScript.</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-cat" id="modalCat">Category</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" x2="6" y1="6" y2="18"></line>
+            <line x1="6" x2="18" y1="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <p class="about-text" id="modalSummary"></p>
+
+      <div class="modal-section-label">Key Implemented Highlights</div>
+      <ul class="bullet-list" id="modalHighlights"></ul>
+
+      <div class="modal-section-label">Tech Stack / Components</div>
+      <div class="chip-list" id="modalStack"></div>
+
+      <div class="modal-note" id="modalNote"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
